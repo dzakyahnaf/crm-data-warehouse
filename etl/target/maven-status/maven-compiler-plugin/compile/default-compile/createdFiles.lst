@@ -1,0 +1,6 @@
+etl\extract\XmlExtractor.class
+etl\extract\CsvExtractor.class
+etl\transform\DataTransformer$1.class
+etl\transform\DataTransformer.class
+etl\load\DataLoader.class
+etl\Main.class
